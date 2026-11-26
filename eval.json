@@ -1,0 +1,17 @@
+[
+  {"question": "How long does Mercury take to orbit the Sun?", "answer": "88 Earth days", "type": "simple"},
+  {"question": "What percentage of the Solar System's mass does the Sun hold?", "answer": "99.86%", "type": "simple"},
+  {"question": "What is the average surface temperature of Venus?", "answer": "465°C", "type": "simple"},
+  {"question": "How many moons does Saturn have?", "answer": "146", "type": "simple"},
+  {"question": "How many known moons does Jupiter have?", "answer": "95", "type": "simple"},
+  {"question": "What is the largest moon in the Solar System?", "answer": "Ganymede", "type": "simple"},
+  {"question": "How tall is Olympus Mons on Mars?", "answer": "Nearly 22 kilometres", "type": "simple"},
+  {"question": "What is the axial tilt of Uranus?", "answer": "97.77 degrees", "type": "simple"},
+  {"question": "How long does Neptune take to orbit the Sun?", "answer": "About 164.80 Earth years", "type": "simple"},
+  {"question": "Why is Venus hotter than Mercury?", "answer": "A runaway greenhouse effect from its dense carbon dioxide atmosphere traps heat", "type": "complex"},
+  {"question": "Compare the colours of Uranus and Neptune and explain the difference.", "answer": "Uranus is pale cyan because methane absorbs red light; Neptune is a deeper azure due to differences in aerosol haze and methane distribution", "type": "complex"},
+  {"question": "Why did the asteroid belt not form a planet?", "answer": "Jupiter's gravitational perturbations prevented the material from accreting", "type": "complex"},
+  {"question": "Why are the inner planets rocky while the outer planets are gas-rich?", "answer": "Beyond the frost line volatiles could freeze, so outer cores grew massive enough to capture light gases; inside it only metals and silicates condensed", "type": "complex"},
+  {"question": "Why does Earth have predictable seasons?", "answer": "The Moon stabilizes Earth's axial tilt at 23.5 degrees", "type": "complex"},
+  {"question": "Why does Neptune have such fast winds despite receiving so little sunlight?", "answer": "Its weather is powered by internal residual heat rather than solar radiation", "type": "complex"}
+]
