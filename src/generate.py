@@ -16,13 +16,14 @@ SYSTEM = (
 def rag_pipeline(query, model=MODEL, k=3):
     start = time.time()
     hits = retrieve(query, chunks, vectors, k)
+    retrieval_latency = time.time() - start
     context = "\n\n---\n\n".join(chunk for _, chunk in hits)
 
     messages = [
         {"role": "system", "content": SYSTEM},
         {"role": "user", "content": f"Context:\n{context}\n\nQuestion: {query}"},
     ]
-    resp = completion(model=model, messages=messages)
+    resp = completion(model=model, messages=messages, num_retries=3)
     latency = time.time() - start
 
     in_tok = resp.usage.prompt_tokens
@@ -37,6 +38,7 @@ def rag_pipeline(query, model=MODEL, k=3):
         "input_tokens": in_tok,
         "output_tokens": out_tok,
         "cost": cost,
+        "retrieval_latency": retrieval_latency,
         "latency": latency,
         "top_score": hits[0][0],
         "sources": [chunk[:40] for _, chunk in hits],
@@ -52,4 +54,6 @@ if __name__ == "__main__":
         print(f"\nQ: {q}")
         print(f"A: {r['answer']}")
         print(f"   tokens in/out: {r['input_tokens']}/{r['output_tokens']} | "
-              f"latency: {r['latency']:.1f}s | cost: ${r['cost']:.6f} | top score: {r['top_score']:.2f}")
+              f"retrieval: {r['retrieval_latency']:.3f}s | total: {r['latency']:.1f}s | "
+              f"cost: ${r['cost']:.6f} | top score: {r['top_score']:.2f}")
+
