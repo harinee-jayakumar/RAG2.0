@@ -1,0 +1,55 @@
+﻿import time
+from dotenv import load_dotenv
+from litellm import completion
+from retrieve import build_index, retrieve
+from config import MODEL, PRICES
+
+load_dotenv()
+chunks, vectors = build_index()
+
+SYSTEM = (
+    "You answer questions using ONLY the context provided. "
+    "If the context does not contain the answer, say \"I don't know.\" "
+    "Keep answers short and factual."
+)
+
+def rag_pipeline(query, model=MODEL, k=3):
+    start = time.time()
+    hits = retrieve(query, chunks, vectors, k)
+    context = "\n\n---\n\n".join(chunk for _, chunk in hits)
+
+    messages = [
+        {"role": "system", "content": SYSTEM},
+        {"role": "user", "content": f"Context:\n{context}\n\nQuestion: {query}"},
+    ]
+    resp = completion(model=model, messages=messages)
+    latency = time.time() - start
+
+    in_tok = resp.usage.prompt_tokens
+    out_tok = resp.usage.completion_tokens
+    price = PRICES[model]
+    cost = in_tok * price["input"] + out_tok * price["output"]
+
+    return {
+        "query": query,
+        "answer": resp.choices[0].message.content,
+        "model": model,
+        "input_tokens": in_tok,
+        "output_tokens": out_tok,
+        "cost": cost,
+        "latency": latency,
+        "top_score": hits[0][0],
+        "sources": [chunk[:40] for _, chunk in hits],
+    }
+
+if __name__ == "__main__":
+    for q in [
+        "How many moons does Saturn have?",
+        "Why is Venus hotter than Mercury?",
+        "Who won the 2022 football world cup?",
+    ]:
+        r = rag_pipeline(q)
+        print(f"\nQ: {q}")
+        print(f"A: {r['answer']}")
+        print(f"   tokens in/out: {r['input_tokens']}/{r['output_tokens']} | "
+              f"latency: {r['latency']:.1f}s | cost: ${r['cost']:.6f} | top score: {r['top_score']:.2f}")
