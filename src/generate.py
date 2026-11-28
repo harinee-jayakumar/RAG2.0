@@ -23,7 +23,7 @@ def rag_pipeline(query, model=MODEL, k=3):
         {"role": "system", "content": SYSTEM},
         {"role": "user", "content": f"Context:\n{context}\n\nQuestion: {query}"},
     ]
-    resp = completion(model=model, messages=messages, num_retries=3, reasoning_effort="low")
+    resp = completion(model=model, messages=messages, num_retries=3, api_base="http://localhost:11434")
     latency = time.time() - start
 
     in_tok = resp.usage.prompt_tokens
@@ -56,6 +56,7 @@ if __name__ == "__main__":
         print(f"   tokens in/out: {r['input_tokens']}/{r['output_tokens']} | "
               f"retrieval: {r['retrieval_latency']:.3f}s | total: {r['latency']:.1f}s | "
               f"cost: ${r['cost']:.6f} | top score: {r['top_score']:.2f}")
+
 
 
 
