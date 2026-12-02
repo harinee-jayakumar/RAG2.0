@@ -3,7 +3,7 @@ import numpy as np
 from retrieve import model
 
 CORPUS_VERSION = "v1"   # bump this whenever documents are re-ingested
-THRESHOLD = 0.90        # starting guess, we tune it properly later
+THRESHOLD = 0.80        # starting guess, we tune it properly later
 
 def normalize(q):
     q = re.sub(r"[^\w\s]", "", q.lower())
@@ -47,3 +47,4 @@ def cached_answer(query, cache, threshold=THRESHOLD):
     r["cache_hit"] = 0
     cache.store(q_vec, r)
     return r
+
