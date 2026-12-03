@@ -1,7 +1,7 @@
 ﻿import json
 from cache import embed
 
-pairs = json.load(open("pairs.json", encoding="utf-8"))
+pairs = json.load(open("pairs.json", encoding="utf-8-sig"))
 
 def scores(kind):
     return [(float(embed(a) @ embed(b)), a, b) for a, b in pairs[kind]]
@@ -26,3 +26,4 @@ for i in range(70, 98):
     if safe is None and false == 0:
         safe = t
 print(f"\nLowest threshold with zero false hits: {safe}")
+

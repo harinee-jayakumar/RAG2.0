@@ -1,9 +1,10 @@
 ﻿import re, time
 import numpy as np
 from retrieve import model
+from guard import same_entities
 
 CORPUS_VERSION = "v1"        # bump this whenever documents are re-ingested
-THRESHOLD = 0.80             # tuned properly in a later session
+THRESHOLD = 0.80             # chosen from the pair sweep (with the entity guard)
 TTL_SECONDS = 24 * 3600      # entries expire after 24 hours
 
 def normalize(q):
@@ -18,8 +19,8 @@ class SemanticCache:
         self.vectors = []
         self.entries = []
 
-    def nearest(self, q_vec, version, ttl):
-        """Closest entry that is still valid (right version, not expired)."""
+    def nearest(self, q_vec, version, ttl, query=None):
+        """Closest entry that is valid: right version, not expired, same planets."""
         if not self.vectors:
             return None, 0.0
         scores = np.array(self.vectors) @ q_vec
@@ -27,15 +28,18 @@ class SemanticCache:
         for i, e in enumerate(self.entries):
             if e["version"] != version or now - e["time"] > ttl:
                 scores[i] = -1.0
+            elif query is not None and e["query"] is not None and not same_entities(query, e["query"]):
+                scores[i] = -1.0
         i = int(np.argmax(scores))
         return self.entries[i], float(scores[i])
 
-    def store(self, q_vec, result, version=None):
+    def store(self, q_vec, result, version=None, query=None):
         ans = result["answer"].strip()
         if not ans or "i don't know" in ans.lower():
             return False        # never cache refusals or empty answers
         self.vectors.append(q_vec)
         self.entries.append({"result": result,
+                             "query": query or result.get("query"),
                              "version": version or CORPUS_VERSION,
                              "time": time.time()})
         return True
@@ -45,7 +49,7 @@ def lookup(query, cache, threshold=THRESHOLD, version=None, ttl=TTL_SECONDS):
     version = version or CORPUS_VERSION
     start = time.time()
     q_vec = embed(query)
-    entry, score = cache.nearest(q_vec, version, ttl)
+    entry, score = cache.nearest(q_vec, version, ttl, query)
     if entry is not None and score >= threshold:
         r = dict(entry["result"])
         r.update(query=query, model="cache", input_tokens=0, output_tokens=0,
@@ -61,5 +65,5 @@ def cached_answer(query, cache, threshold=THRESHOLD):
     from generate import rag_pipeline
     r = rag_pipeline(query)      # if this raises, nothing is cached
     r["cache_hit"] = 0
-    cache.store(q_vec, r)
+    cache.store(q_vec, r, query=query)
     return r
