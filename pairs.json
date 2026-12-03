@@ -1,0 +1,30 @@
+﻿{
+  "paraphrase": [
+    ["How long does Mercury take to orbit the Sun?", "What is the length of Mercury's orbital period?"],
+    ["How many moons does Saturn have?", "Saturn's moon count?"],
+    ["What is the average surface temperature of Venus?", "How hot is the surface of Venus on average?"],
+    ["How tall is Olympus Mons on Mars?", "What is the height of Olympus Mons?"],
+    ["What is the axial tilt of Uranus?", "By how many degrees is Uranus tilted?"],
+    ["How long does Neptune take to orbit the Sun?", "How many Earth years is Neptune's orbit?"],
+    ["What is the largest moon in the Solar System?", "Which moon is the biggest in the Solar System?"],
+    ["Why is Venus hotter than Mercury?", "What makes Venus hotter than Mercury?"],
+    ["Why does Earth have predictable seasons?", "What gives Earth regular seasons?"],
+    ["What percentage of the Solar System's mass does the Sun hold?", "How much of the Solar System's mass is in the Sun?"],
+    ["How many known moons does Jupiter have?", "What is the number of known moons Jupiter has?"],
+    ["Why does Neptune have such fast winds?", "What causes the very fast winds on Neptune?"]
+  ],
+  "near_miss": [
+    ["How many moons does Saturn have?", "How many moons does Jupiter have?"],
+    ["How many moons does Saturn have?", "How many moons does Uranus have?"],
+    ["How long does Mercury take to orbit the Sun?", "How long does Venus take to orbit the Sun?"],
+    ["How long does Neptune take to orbit the Sun?", "How long does Uranus take to orbit the Sun?"],
+    ["What is the axial tilt of Uranus?", "What is the axial tilt of Earth?"],
+    ["What is the average surface temperature of Venus?", "What is the average surface temperature of Mars?"],
+    ["How tall is Olympus Mons on Mars?", "How long is Valles Marineris on Mars?"],
+    ["What is the diameter of Jupiter?", "What is the diameter of Saturn?"],
+    ["Why is Venus hotter than Mercury?", "Why is Mercury hotter than Venus?"],
+    ["How many moons does Uranus have?", "How many rings does Uranus have?"],
+    ["What is the largest moon in the Solar System?", "What is the largest planet in the Solar System?"],
+    ["How far is Mars from the Sun?", "How far is Jupiter from the Sun?"]
+  ]
+}
