@@ -1,7 +1,8 @@
-﻿import json
+﻿import json, sys
 from router import classify
 
-items = json.load(open("eval_full.json", encoding="utf-8-sig"))
+path = sys.argv[1] if len(sys.argv) > 1 else "eval_full.json"
+items = json.load(open(path, encoding="utf-8-sig"))
 wrong = 0
 for it in items:
     label, reasons = classify(it["question"])
