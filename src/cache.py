@@ -1,4 +1,4 @@
-﻿import re, time
+﻿import json, os, re, time
 import numpy as np
 from retrieve import model
 from guard import same_entities
@@ -15,9 +15,30 @@ def embed(q):
     return model.encode([normalize(q)], normalize_embeddings=True)[0]
 
 class SemanticCache:
-    def __init__(self):
+    def __init__(self, path=None):
+        self.path = path            # None = in-memory only
         self.vectors = []
         self.entries = []
+        if path and os.path.exists(path):
+            self._load()
+
+    def _load(self):
+        try:
+            with open(self.path, encoding="utf-8-sig") as f:
+                data = json.load(f)
+            self.vectors = [np.array(v, dtype=np.float32) for v in data["vectors"]]
+            self.entries = data["entries"]
+        except Exception:
+            self.vectors, self.entries = [], []   # unreadable file: start empty
+
+    def _save(self):
+        if not self.path:
+            return
+        tmp = self.path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump({"vectors": [v.tolist() for v in self.vectors],
+                       "entries": self.entries}, f, default=str)
+        os.replace(tmp, self.path)
 
     def nearest(self, q_vec, version, ttl, query=None):
         """Closest entry that is valid: right version, not expired, same planets."""
@@ -28,7 +49,7 @@ class SemanticCache:
         for i, e in enumerate(self.entries):
             if e["version"] != version or now - e["time"] > ttl:
                 scores[i] = -1.0
-            elif query is not None and e["query"] is not None and not same_entities(query, e["query"]):
+            elif query is not None and e.get("query") is not None and not same_entities(query, e["query"]):
                 scores[i] = -1.0
         i = int(np.argmax(scores))
         return self.entries[i], float(scores[i])
@@ -37,11 +58,12 @@ class SemanticCache:
         ans = result["answer"].strip()
         if not ans or "i don't know" in ans.lower():
             return False        # never cache refusals or empty answers
-        self.vectors.append(q_vec)
+        self.vectors.append(np.asarray(q_vec, dtype=np.float32))
         self.entries.append({"result": result,
                              "query": query or result.get("query"),
                              "version": version or CORPUS_VERSION,
                              "time": time.time()})
+        self._save()
         return True
 
 def lookup(query, cache, threshold=THRESHOLD, version=None, ttl=TTL_SECONDS):

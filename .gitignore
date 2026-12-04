@@ -2,4 +2,7 @@
 __pycache__/
 logs.db
 .env
-*.pyc
+*.pyccache_store.json
+test_cache_store.json
+cache_store.json
+test_cache_store.json
