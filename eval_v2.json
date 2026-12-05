@@ -1,0 +1,152 @@
+[
+  {
+    "question": "How long does Mercury take to orbit the Sun?",
+    "answer": "88 Earth days",
+    "type": "simple"
+  },
+  {
+    "question": "What percentage of the Solar System's mass does the Sun hold?",
+    "answer": "99.86%",
+    "type": "simple"
+  },
+  {
+    "question": "What is the average surface temperature of Venus?",
+    "answer": "465°C",
+    "type": "simple"
+  },
+  {
+    "question": "How many moons does Saturn have?",
+    "answer": "146",
+    "type": "simple"
+  },
+  {
+    "question": "How many known moons does Jupiter have?",
+    "answer": "95",
+    "type": "simple"
+  },
+  {
+    "question": "How tall is Olympus Mons on Mars?",
+    "answer": "Nearly 22 kilometres",
+    "type": "simple"
+  },
+  {
+    "question": "What is the axial tilt of Uranus?",
+    "answer": "97.77 degrees",
+    "type": "simple"
+  },
+  {
+    "question": "How long does Neptune take to orbit the Sun?",
+    "answer": "About 164.80 Earth years",
+    "type": "simple"
+  },
+  {
+    "question": "Why is Venus hotter than Mercury?",
+    "answer": "A runaway greenhouse effect from its dense carbon dioxide atmosphere traps heat",
+    "type": "complex"
+  },
+  {
+    "question": "Why does Neptune have such fast winds despite receiving so little sunlight?",
+    "answer": "Its weather is powered by internal residual heat rather than solar radiation",
+    "type": "complex"
+  },
+  {
+    "question": "What is the temperature of the Sun's core?",
+    "answer": "About 15 million degrees Celsius",
+    "type": "simple"
+  },
+  {
+    "question": "How long does sunlight take to reach Earth?",
+    "answer": "About 8 minutes and 20 seconds",
+    "type": "simple"
+  },
+  {
+    "question": "What is the average distance from Earth to the Moon?",
+    "answer": "384,400 kilometres",
+    "type": "simple"
+  },
+  {
+    "question": "When did Apollo 11 land on the Moon?",
+    "answer": "July 20, 1969",
+    "type": "simple"
+  },
+  {
+    "question": "Why does the same side of the Moon always face Earth?",
+    "answer": "The Moon is tidally locked: it rotates once in the 27.3 days it takes to orbit Earth",
+    "type": "complex"
+  },
+  {
+    "question": "How many active volcanoes does Io have?",
+    "answer": "More than 400",
+    "type": "simple"
+  },
+  {
+    "question": "How does the size of Ganymede compare with Mercury?",
+    "answer": "Ganymede (5,268 km) is larger than Mercury (4,879 km)",
+    "type": "complex"
+  },
+  {
+    "question": "What is the surface temperature of Titan?",
+    "answer": "About -179 degrees Celsius",
+    "type": "simple"
+  },
+  {
+    "question": "Why is Enceladus of interest in the search for life?",
+    "answer": "It has a subsurface ocean and south polar geysers that spray water vapour, salts and organic molecules",
+    "type": "complex"
+  },
+  {
+    "question": "When did Curiosity land on Mars?",
+    "answer": "August 6, 2012",
+    "type": "simple"
+  },
+  {
+    "question": "How many flights did the Ingenuity helicopter make?",
+    "answer": "72",
+    "type": "simple"
+  },
+  {
+    "question": "How long did Opportunity operate compared with its planned 90 days?",
+    "answer": "About 14 years, far longer than the planned 90 days",
+    "type": "complex"
+  },
+  {
+    "question": "How long does Halley's Comet take to orbit the Sun?",
+    "answer": "About 76 years",
+    "type": "simple"
+  },
+  {
+    "question": "Why do comet tails point away from the Sun?",
+    "answer": "The solar wind and the pressure of sunlight push gas and dust away from the Sun",
+    "type": "complex"
+  },
+  {
+    "question": "When did New Horizons fly past Pluto?",
+    "answer": "July 14, 2015",
+    "type": "simple"
+  },
+  {
+    "question": "Why is Pluto classified as a dwarf planet?",
+    "answer": "It has not cleared the neighbourhood around its orbit of other objects",
+    "type": "complex"
+  },
+  {
+    "question": "When did Voyager 1 enter interstellar space?",
+    "answer": "August 2012",
+    "type": "simple"
+  },
+  {
+    "question": "Why has the Oort Cloud never been observed directly?",
+    "answer": "Its objects are small, dark and extremely far away, so it is inferred from comet orbits",
+    "type": "complex"
+  },
+  {
+    "question": "When was Sputnik 1 launched?",
+    "answer": "October 4, 1957",
+    "type": "simple"
+  },
+  {
+    "question": "Why did Mars end up so small?",
+    "answer": "In the Grand Tack hypothesis Jupiter swept away much of the material in the region where Mars formed",
+    "type": "complex"
+  }
+]

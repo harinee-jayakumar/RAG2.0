@@ -1,0 +1,17 @@
+Exploring Mars
+Mars is the most explored planet beyond Earth. Its orbit takes 687 Earth days, and a day on Mars, called a sol, lasts about 24 hours and 37 minutes. Surface gravity is about 38 percent of Earth's, and the average temperature is around -60 degrees Celsius. Its polar caps contain water ice and frozen carbon dioxide, and dust storms sometimes grow large enough to cover the whole planet. Radio signals take between about 4 and 24 minutes to travel between Earth and Mars, depending on their positions, and a spacecraft needs roughly seven months to make the trip.
+
+Early missions
+Mariner 4 made the first successful flyby of Mars in 1965 and returned the first close-up photographs. Two Viking landers touched down in 1976, Viking 1 on July 20 and Viking 2 on September 3, and carried experiments that searched for signs of microbial life. The results were ambiguous and the question remained open. Mars Pathfinder landed in 1997 and delivered Sojourner, the first rover on Mars.
+
+Spirit and Opportunity
+The twin rovers Spirit and Opportunity landed in January 2004 on opposite sides of the planet. Each was designed to last 90 days. Spirit worked for about six years, and Opportunity kept going for about 14 years until a global dust storm in 2018 cut off its solar power. Both found minerals that form in the presence of liquid water.
+
+Curiosity
+Curiosity, a car-sized rover, landed on August 6, 2012, in Gale Crater using a rocket-powered sky crane. It found that Gale Crater once held a lake with water chemistry that could have supported microbial life, and it has also detected organic molecules and seasonal changes in methane.
+
+Perseverance and Ingenuity
+Perseverance landed on February 18, 2021, in Jezero Crater, the site of an ancient river delta. It collects and stores rock samples in sealed tubes for a possible future return to Earth, and it tested a device that makes oxygen from the carbon dioxide in the atmosphere. It carried Ingenuity, a small helicopter that made the first powered, controlled flight on another planet on April 19, 2021. Ingenuity was meant to fly five times but completed 72 flights before it was damaged in a landing in January 2024.
+
+Orbiters
+Orbiters such as MAVEN, which arrived in 2014, study how the Martian atmosphere has been lost to space. This helps explain how Mars changed from a wetter world into a cold desert.

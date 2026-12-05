@@ -1,0 +1,14 @@
+Comets
+Comets are small icy bodies, sometimes described as dirty snowballs, made of ice, dust and rock. The solid core, called the nucleus, is typically only a few kilometres across. When a comet comes close to the Sun, the ice turns to gas and releases dust, forming a glowing cloud called the coma and one or two tails that can stretch for millions of kilometres. A comet's tails always point away from the Sun, whichever direction the comet is moving, because the solar wind and the pressure of sunlight push gas and dust away.
+
+Short-period and long-period comets
+Comets with orbits shorter than 200 years are called short-period comets, and most are thought to come from the Kuiper Belt and scattered disc. Long-period comets take more than 200 years and arrive from all directions, which suggests they originate in the far-off Oort Cloud. Halley's Comet is the best-known short-period comet. It orbits the Sun about every 76 years, was last seen near the Sun in February 1986, and will return in 2061. In July 1994 pieces of Comet Shoemaker-Levy 9 crashed into Jupiter, the first time astronomers directly observed a collision between two Solar System bodies.
+
+Asteroids
+Asteroids are rocky or metallic remnants from the formation of the planets. Most orbit in the main belt between Mars and Jupiter. C-type asteroids are dark and rich in carbon, S-type asteroids are stony, and M-type asteroids are metallic. The largest, Ceres, is about 940 kilometres across, while Vesta measures about 525 kilometres. Despite the large number of asteroids, their total mass is smaller than that of Earth's Moon, and they are spread so thinly that spacecraft cross the belt without special precautions.
+
+Meteoroids, meteors and meteorites
+A meteoroid is a small piece of rock or metal in space. When it enters Earth's atmosphere and burns up, the streak of light is a meteor, and any piece that survives and lands is a meteorite. The impact of an asteroid about 10 kilometres wide at Chicxulub, in what is now Mexico, around 66 million years ago is widely linked to the extinction of the dinosaurs.
+
+Visiting small bodies
+NEAR Shoemaker landed on the asteroid Eros in 2001. Japan's Hayabusa2 returned samples from the asteroid Ryugu in December 2020. NASA's OSIRIS-REx collected material from the asteroid Bennu and delivered it to Earth on September 24, 2023. In the DART test on September 26, 2022, a spacecraft deliberately crashed into the small asteroid Dimorphos, and the impact shortened its orbit around its larger companion by about 32 minutes. It was the first demonstration of changing an asteroid's motion to practise planetary defence.

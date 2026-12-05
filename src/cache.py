@@ -3,7 +3,7 @@ import numpy as np
 from retrieve import model
 from guard import same_entities
 
-CORPUS_VERSION = "v1"        # bump this whenever documents are re-ingested
+CORPUS_VERSION = "v2"        # bump this whenever documents are re-ingested
 THRESHOLD = 0.86             # chosen from the pair sweep (with the entity guard)
 TTL_SECONDS = 24 * 3600      # entries expire after 24 hours
 
@@ -89,4 +89,6 @@ def cached_answer(query, cache, threshold=THRESHOLD):
     r["cache_hit"] = 0
     cache.store(q_vec, r, query=query)
     return r
+
+
 

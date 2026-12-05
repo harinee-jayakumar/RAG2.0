@@ -1,0 +1,20 @@
+The Sun
+The Sun is the star at the centre of the Solar System, a G-type main-sequence star about 4.6 billion years old. It has a diameter of roughly 1.39 million kilometres, about 109 times the diameter of Earth, and a mass about 333,000 times that of Earth. Around 1.3 million Earths could fit inside its volume. At an average distance of 149.6 million kilometres, it provides nearly all the light and heat that reaches the planets.
+
+Energy source
+The Sun shines because of nuclear fusion in its core, where the temperature is about 15 million degrees Celsius. There, hydrogen nuclei fuse into helium. Each second the Sun converts about 600 million tonnes of hydrogen into helium, and roughly four million tonnes of matter are turned into energy. That energy takes many thousands of years to work its way out through the dense interior, but once it leaves the surface as sunlight it crosses the gap to Earth in about 8 minutes and 20 seconds.
+
+Layers of the Sun
+The Sun has no solid surface. Its interior is divided into the core, the radiative zone and the convective zone. In the radiative zone energy moves outward as radiation, and in the convective zone hot gas rises while cooler gas sinks. The visible surface is called the photosphere, with a temperature of about 5,500 degrees Celsius. Above it lie the chromosphere and the corona, the Sun's outer atmosphere. The corona reaches temperatures of more than one million degrees Celsius, far hotter than the photosphere beneath it, and why this happens is a long-standing puzzle known as the coronal heating problem.
+
+Sunspots and the solar cycle
+Sunspots are dark patches on the photosphere. They look dark because they are cooler, at about 3,500 degrees Celsius, than the surrounding surface. Strong magnetic fields hold back the flow of heat from below and cause the cooling. The number of sunspots rises and falls in a cycle of about 11 years. At the end of each cycle the Sun's magnetic poles swap places, so the full magnetic cycle lasts about 22 years. Near solar maximum the Sun produces more flares and coronal mass ejections.
+
+Solar wind and space weather
+The Sun constantly releases a stream of charged particles called the solar wind, which typically travels at 400 to 800 kilometres per second. A solar flare is a sudden burst of radiation, while a coronal mass ejection is a huge cloud of magnetised plasma thrown into space. When these reach Earth they can disturb satellites, radio communications and power grids. The strongest geomagnetic storm on record, the Carrington Event, struck in 1859. Charged particles guided by Earth's magnetic field toward the poles collide with atmospheric gases and create the aurora, known as the northern lights in the Arctic and the southern lights in the Antarctic.
+
+Rotation
+Because the Sun is a ball of gas, it does not rotate as a single solid body. Its equator turns once in about 25 days, while regions near the poles take about 35 days. This differential rotation twists the magnetic field and helps drive solar activity.
+
+The future of the Sun
+The Sun is about halfway through a main-sequence lifetime of roughly 10 billion years, and it is slowly growing brighter. In about 5 billion years the hydrogen in its core will run low, and the Sun will swell into a red giant that may engulf Mercury and Venus. It will then shed its outer layers as a planetary nebula and leave behind a small, dense white dwarf.

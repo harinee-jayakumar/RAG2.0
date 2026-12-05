@@ -1,12 +1,11 @@
 ﻿import numpy as np
 from sentence_transformers import SentenceTransformer
-from ingest import load_text, heading_chunks
+from ingest import all_chunks
 
 model = SentenceTransformer("all-MiniLM-L6-v2")
 
 def build_index():
-    text = load_text()["solar_system.txt"]
-    chunks = heading_chunks(text)
+    chunks = [c for _, c in all_chunks()]
     vectors = model.encode(chunks, normalize_embeddings=True)
     return chunks, vectors
 
@@ -19,11 +18,7 @@ def retrieve(query, chunks, vectors, k=3):
 if __name__ == "__main__":
     chunks, vectors = build_index()
     print(f"Indexed {len(chunks)} chunks, vector size {vectors.shape[1]}")
-    for q in [
-        "How many moons does Saturn have?",
-        "How many known moons does Jupiter have?",
-        "Why is Venus hotter than Mercury?",
-    ]:
+    for q in ["How many moons does Saturn have?", "What is the surface temperature of Titan?"]:
         print(f"\nQ: {q}")
         for score, chunk in retrieve(q, chunks, vectors):
             print(f"  {score:.3f}  {chunk[:60]!r}")

@@ -1,0 +1,20 @@
+The Galilean Moons of Jupiter
+Galileo Galilei discovered the four largest moons of Jupiter in January 1610 using an early telescope. Io, Europa, Ganymede and Callisto are now called the Galilean moons. Their discovery was important evidence that not everything in the sky orbits Earth.
+
+Orbits and resonance
+Io, Europa and Ganymede are locked in an orbital resonance: for every orbit of Ganymede, Europa completes two and Io completes four. The moons orbit Jupiter in 1.77 days (Io), 3.55 days (Europa), 7.15 days (Ganymede) and 16.69 days (Callisto). Their average distances from Jupiter are about 421,700 kilometres for Io, 671,000 for Europa, 1,070,000 for Ganymede and 1,883,000 for Callisto.
+
+Io
+Io has a diameter of 3,643 kilometres and is the most volcanically active body in the Solar System, with more than 400 active volcanoes. Its eruptions throw sulphur compounds high above the surface, which gives Io its yellow, orange and red colours. The heat comes from tidal heating: Jupiter's gravity, together with the pulls of Europa and Ganymede, constantly flexes Io and warms its interior by friction.
+
+Europa
+Europa has a diameter of 3,122 kilometres and a bright surface of water ice crossed by long cracks. Beneath the ice crust lies a global ocean of liquid salt water, which may hold more water than all of Earth's oceans combined. Because it has liquid water and possibly the right chemistry, Europa is one of the most promising places in the Solar System to search for life. NASA's Europa Clipper spacecraft launched in October 2024 to study the moon, and it is due to arrive at the Jupiter system in 2030.
+
+Ganymede
+Ganymede is the largest moon in the Solar System, with a diameter of 5,268 kilometres. That makes it bigger than the planet Mercury, which is 4,879 kilometres across, although Ganymede has less than half of Mercury's mass because it is made largely of ice and rock. It is the only moon known to generate its own magnetic field, and it probably has a salty ocean buried deep beneath its surface.
+
+Callisto
+Callisto has a diameter of 4,821 kilometres and one of the most heavily cratered surfaces in the Solar System, a sign that its surface is extremely old. Unlike its inner neighbours it is not caught in the orbital resonance, and it shows little geological activity. It may also have a subsurface ocean.
+
+Studying the moons
+The Galileo orbiter circled Jupiter from 1995 to 2003 and made repeated flybys of the moons. Its magnetic measurements were an early sign of the ocean beneath Europa's ice. The Juno spacecraft made close flybys of Io in December 2023 and February 2024.

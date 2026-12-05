@@ -1,0 +1,14 @@
+The Kuiper Belt
+The Kuiper Belt is a ring of icy bodies extending from the orbit of Neptune at about 30 AU out to roughly 50 AU. It contains hundreds of thousands of objects larger than 100 kilometres across, as well as trillions of smaller comet-like bodies. Many objects, called plutinos, are locked in a 3:2 resonance with Neptune, which means they orbit twice for every three orbits of Neptune. Pluto is the best-known plutino. Objects in the main part of the belt, called classical Kuiper Belt objects, follow nearly circular orbits that are little affected by Neptune.
+
+Arrokoth
+On January 1, 2019, NASA's New Horizons flew past Arrokoth, a Kuiper Belt object about 36 kilometres long. Arrokoth is a contact binary, made of two lobes that gently stuck together, which is evidence that planetesimals formed by slow gravitational gathering rather than violent collisions. It was the most distant object ever explored by a spacecraft at the time of the flyby.
+
+The scattered disc and Sedna
+Beyond the belt lies the scattered disc, whose objects have been thrown into stretched, tilted orbits by Neptune's gravity. Farther still is Sedna, an object whose orbit carries it as close as about 76 AU and out to close to 1,000 AU, taking more than 11,000 years for one orbit. Sedna's orbit is too distant to be explained by Neptune, and some astronomers have proposed that an undiscovered massive planet, sometimes called Planet Nine, shapes the orbits of such objects. No such planet has been found, and the idea is debated.
+
+The heliopause and interstellar space
+The Sun's wind blows a bubble called the heliosphere, whose edge is the heliopause, at about 120 AU. Voyager 1 crossed it in August 2012 and became the first spacecraft in interstellar space. Voyager 2 crossed in November 2018. Both were launched in 1977.
+
+The Oort Cloud
+The Oort Cloud is a hypothetical spherical shell of icy bodies that is thought to surround the Sun at distances between roughly 2,000 and 100,000 AU. It is named after the Dutch astronomer Jan Oort, who proposed it in 1950 to explain why long-period comets arrive from all directions. No Oort Cloud object has ever been directly observed, because such objects would be small, dark and extremely far away, so the cloud is inferred from the orbits of comets. Voyager 1 would need about 300 years to reach the inner edge of the cloud and about 30,000 years to pass through it. The Oort Cloud marks the limit of the Sun's gravitational influence.

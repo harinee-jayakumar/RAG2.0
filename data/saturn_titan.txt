@@ -1,0 +1,17 @@
+Saturn's Rings
+Saturn's rings are the most extensive ring system of any planet. They are made mostly of water ice, in pieces ranging from tiny grains to boulders as big as houses. The main rings are labelled with letters in the order they were discovered, so from the planet outward the sequence is D, C, B, A, F, G and E. The rings are bright because ice reflects sunlight well.
+
+The Cassini Division
+The A and B rings are separated by the Cassini Division, a gap about 4,800 kilometres wide discovered by Giovanni Cassini in 1675. The gap is kept mostly clear by the gravitational pull of the moon Mimas.
+
+Saturn itself
+Saturn's axial tilt is 26.7 degrees, so over its 29.45-year orbit the rings are seen from different angles, appearing wide open at some times and edge-on at others. A hexagonal storm pattern surrounds Saturn's north pole. A day on Saturn lasts about 10.7 hours.
+
+Cassini-Huygens
+The Cassini-Huygens mission launched in 1997 and entered orbit around Saturn in 2004. It carried the European Huygens probe, which landed on Titan on January 14, 2005, the first landing in the outer Solar System. Cassini studied Saturn, its rings and its moons for 13 years. On September 15, 2017, mission controllers deliberately sent it into Saturn's atmosphere, where it burned up, to avoid contaminating moons that might support life.
+
+Titan
+Titan has a diameter of 5,150 kilometres, making it the second largest moon in the Solar System after Ganymede. Its atmosphere is about 95 percent nitrogen, with methane, and the surface pressure is about 1.5 times Earth's. The surface temperature is about -179 degrees Celsius. At that temperature methane behaves the way water does on Earth: it forms clouds, falls as rain, and fills rivers, lakes and seas. The largest sea, Kraken Mare, is hundreds of kilometres across. NASA's Dragonfly rotorcraft is planned to fly between sites on Titan, with launch planned for 2028.
+
+Enceladus
+Enceladus is a small moon, only about 504 kilometres across, but Cassini found geysers at its south pole spraying water vapour, ice grains, salts and organic molecules into space. The plumes come from a global ocean of liquid water beneath the icy crust, and Cassini detected molecular hydrogen in them, which hints at chemical energy sources. A subsurface ocean with organic molecules and a source of energy makes Enceladus a prime target in the search for life.

@@ -1,0 +1,17 @@
+How the Planets Formed
+The Solar System formed from a cloud of gas and dust, the solar nebula, which collapsed under gravity about 4.6 billion years ago. The oldest dated solids in meteorites, tiny calcium-aluminium-rich inclusions, are 4.567 billion years old, and scientists use them to mark the start of the Solar System. A shock wave from a nearby supernova may have triggered the collapse, although this is uncertain.
+
+The protoplanetary disc
+As the cloud collapsed it spun faster and flattened into a disc. Most of the material fell into the centre to form the Sun, and the rest of the disc, hot near the Sun and cold farther out, became the raw material for planets. Close to the Sun only metals and rock could stay solid. Beyond the frost line, which lies between the orbits of Mars and Jupiter, water, ammonia and methane could freeze into ice, so there was far more solid material available.
+
+From dust to planets
+Dust grains stuck together to form pebbles and then planetesimals, bodies a kilometre or more across. Their gravity pulled in more material in a process called accretion, building planetary embryos the size of the Moon or Mars. The terrestrial planets took roughly 10 to 100 million years to finish growing. Heat from collisions and radioactive decay melted the young planets, and dense metals sank to form cores while lighter rock rose to form mantles and crusts, a process known as differentiation.
+
+Giant planets
+The leading explanation for the giant planets is the core accretion model. A solid core of about 10 Earth masses formed first, and its gravity became strong enough to pull in huge amounts of hydrogen and helium gas. Because gas in the disc dispersed within a few million years, helped by powerful winds from the young Sun, the giants had to grow quickly or not at all. An alternative idea, disc instability, proposes that parts of the disc collapsed directly into giant planets.
+
+Migration and the Grand Tack
+Planets did not necessarily stay where they formed. In the Grand Tack hypothesis, Jupiter first migrated inward to about 1.5 AU, then turned back outward when Saturn formed and became locked into resonance with it. On the way, Jupiter swept away much of the material in the region where Mars formed, which would explain why Mars is only about a tenth of Earth's mass. Giant planet migration may also explain the hot Jupiters found around other stars.
+
+Late bombardment
+Cratering records on the Moon suggest that a period of heavy bombardment by asteroids and comets took place around 4.1 to 3.8 billion years ago, possibly caused by a rearrangement of the giant planets' orbits. The timing and cause of this event are still debated.

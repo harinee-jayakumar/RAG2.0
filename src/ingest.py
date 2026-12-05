@@ -4,9 +4,9 @@ DATA_DIR = Path("data")
 
 def load_text():
     texts = {}
-    for f in DATA_DIR.glob("*"):
+    for f in sorted(DATA_DIR.glob("*")):
         if f.suffix in (".txt", ".md"):
-            texts[f.name] = f.read_text(encoding="utf-8")
+            texts[f.name] = f.read_text(encoding="utf-8-sig")
     return texts
 
 def fixed_chunks(text, size=500, overlap=50):
@@ -16,6 +16,7 @@ def fixed_chunks(text, size=500, overlap=50):
         start += size - overlap
     return chunks
 
+# Old heading-aware chunker for solar_system.txt, kept so compare.py still works.
 HEADINGS = {
     "Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune",
     "The Asteroid Belt and the Frost Line",
@@ -35,10 +36,33 @@ def heading_chunks(text):
     chunks.append("\n".join(current).strip())
     return [c for c in chunks if c]
 
+# New chunker: any short line that does not end in punctuation is a heading.
+def is_heading(line):
+    s = line.strip()
+    return bool(s) and len(s) <= 80 and s[-1] not in ".!?,;"
+
+def split_document(text):
+    chunks, current, has_body = [], [], False
+    for line in text.splitlines():
+        if is_heading(line) and has_body:
+            chunks.append("\n".join(current).strip())
+            current, has_body = [], False
+        if line.strip() and not is_heading(line):
+            has_body = True
+        current.append(line)
+    chunks.append("\n".join(current).strip())
+    return [c for c in chunks if c]
+
+def all_chunks():
+    return [(name, c) for name, text in load_text().items() for c in split_document(text)]
+
 if __name__ == "__main__":
-    text = load_text()["solar_system.txt"]
-    for name, fn in [("fixed", fixed_chunks), ("heading", heading_chunks)]:
-        chunks = fn(text)
-        print(f"\n=== {name}: {len(chunks)} chunks ===")
-        for i, c in enumerate(chunks):
-            print(f"[{i}] ({len(c)} chars) {c[:70]!r} ... {c[-40:]!r}")
+    total, tiny = 0, []
+    for name, text in load_text().items():
+        ch = split_document(text)
+        total += len(ch)
+        print(f"{name:24s} chunks={len(ch):2d}  smallest={min(len(c) for c in ch)} chars")
+        tiny += [(name, c[:50]) for c in ch if len(c) < 150]
+    print(f"\ntotal chunks: {total}")
+    for name, c in tiny:
+        print("short chunk:", name, repr(c))

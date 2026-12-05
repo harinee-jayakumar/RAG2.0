@@ -24,7 +24,7 @@ print("3. paraphrase after restart  ->", "HIT (correct)" if hit else "MISS (wron
 hit, _ = lookup("How many moons does Jupiter have?", c2)
 print("4. near-miss after restart   ->", "MISS (correct)" if not hit else "HIT (wrong)")
 
-hit, _ = lookup("What is the number of moons Saturn has?", c2, version="v2")
+hit, _ = lookup("What is the number of moons Saturn has?", c2, version="v3")
 print("5. version bump after restart->", "MISS (correct)" if not hit else "HIT (wrong)")
 
 with open(PATH, "w") as f:
@@ -33,3 +33,5 @@ c3 = SemanticCache(PATH)
 print("6. corrupted file            ->", len(c3.entries), "entries, no crash (0 is correct)")
 
 os.remove(PATH)
+
+

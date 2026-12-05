@@ -14,11 +14,11 @@ cache.store(embed(q), fake("Saturn has 146 moons."))
 hit, _ = lookup(para, cache)
 print("1. fresh entry, same version  ->", "HIT (correct)" if hit else "MISS (wrong)")
 
-hit, _ = lookup(para, cache, version="v2")
+hit, _ = lookup(para, cache, version="v3")
 print("2. corpus bumped to v2        ->", "MISS (correct)" if not hit else "HIT (wrong)")
 
-cache.store(embed(q), fake("Saturn has 150 moons."), version="v2")
-hit, _ = lookup(para, cache, version="v2")
+cache.store(embed(q), fake("Saturn has 150 moons."), version="v3")
+hit, _ = lookup(para, cache, version="v3")
 print("3. new v2 entry served        ->", hit["answer"] if hit else "MISS (wrong)")
 
 time.sleep(0.1)
@@ -27,3 +27,5 @@ print("4. entry older than the TTL   ->", "MISS (correct)" if not hit else "HIT 
 
 print("5. refusal stored?            ->", cache.store(embed("x?"), fake("I don't know.")), "(False is correct)")
 print("6. empty answer stored?       ->", cache.store(embed("y?"), fake("  ")), "(False is correct)")
+
+
