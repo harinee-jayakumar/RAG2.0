@@ -1,0 +1,121 @@
+id,run_id,query,model,cost,latency,quality,cache_hit,timestamp
+16,baseline-2,How long does Mercury take to orbit the Sun?,ollama/llama3.2:3b,6.18e-05,23.159576654434204,1.0,0,2026-11-29 05:53:01
+17,baseline-2,What percentage of the Solar System's mass does the Sun hold?,ollama/llama3.2:3b,7.26e-05,18.957181692123413,1.0,0,2026-11-29 05:53:21
+18,baseline-2,What is the average surface temperature of Venus?,ollama/llama3.2:3b,6.16e-05,7.624735116958618,1.0,0,2026-11-29 05:53:29
+19,baseline-2,How many moons does Saturn have?,ollama/llama3.2:3b,7.000000000000001e-05,19.697644233703613,1.0,0,2026-11-29 05:53:50
+20,baseline-2,How many known moons does Jupiter have?,ollama/llama3.2:3b,6.850000000000001e-05,18.872518301010132,1.0,0,2026-11-29 05:54:10
+21,baseline-2,What is the largest moon in the Solar System?,ollama/llama3.2:3b,8.510000000000001e-05,13.209495782852173,1.0,0,2026-11-29 05:54:24
+22,baseline-2,How tall is Olympus Mons on Mars?,ollama/llama3.2:3b,6.92e-05,19.731088161468506,1.0,0,2026-11-29 05:54:45
+23,baseline-2,What is the axial tilt of Uranus?,ollama/llama3.2:3b,6.82e-05,19.73810577392578,1.0,0,2026-11-29 05:55:06
+24,baseline-2,How long does Neptune take to orbit the Sun?,ollama/llama3.2:3b,6.950000000000001e-05,19.676424741744995,1.0,0,2026-11-29 05:55:26
+25,baseline-2,Why is Venus hotter than Mercury?,ollama/llama3.2:3b,7.75e-05,12.732831001281738,1.0,0,2026-11-29 05:55:40
+26,baseline-2,Compare the colours of Uranus and Neptune and explain the difference.,ollama/llama3.2:3b,8.240000000000001e-05,14.501109600067139,0.8333333333333334,0,2026-11-29 05:55:56
+27,baseline-2,Why did the asteroid belt not form a planet?,ollama/llama3.2:3b,7.9e-05,21.482771158218384,1.0,0,2026-11-29 05:56:18
+28,baseline-2,Why are the inner planets rocky while the outer planets are gas-rich?,ollama/llama3.2:3b,7.360000000000001e-05,20.417721033096313,0.375,0,2026-11-29 05:56:40
+29,baseline-2,Why does Earth have predictable seasons?,ollama/llama3.2:3b,8.360000000000001e-05,22.552738904953003,1.0,0,2026-11-29 05:57:03
+30,baseline-2,Why does Neptune have such fast winds despite receiving so little sunlight?,ollama/llama3.2:3b,7.16e-05,10.175243616104126,1.0,0,2026-11-29 05:57:14
+64,baseline-3,How long does Mercury take to orbit the Sun?,ollama/llama3.2:3b,6.18e-05,33.260350465774536,1.0,0,2026-12-04 05:14:43
+65,baseline-3,What percentage of the Solar System's mass does the Sun hold?,ollama/llama3.2:3b,7.26e-05,20.187111377716064,1.0,0,2026-12-04 05:15:03
+66,baseline-3,What is the average surface temperature of Venus?,ollama/llama3.2:3b,6.16e-05,18.38257598876953,1.0,0,2026-12-04 05:15:22
+67,baseline-3,How many moons does Saturn have?,ollama/llama3.2:3b,7.000000000000001e-05,21.537293910980225,1.0,0,2026-12-04 05:15:43
+68,baseline-3,How many known moons does Jupiter have?,ollama/llama3.2:3b,6.850000000000001e-05,19.750755071640015,1.0,0,2026-12-04 05:16:03
+69,baseline-3,What is the largest moon in the Solar System?,ollama/llama3.2:3b,8.510000000000001e-05,14.58562707901001,1.0,0,2026-12-04 05:16:18
+70,baseline-3,How tall is Olympus Mons on Mars?,ollama/llama3.2:3b,6.92e-05,20.993110418319702,1.0,0,2026-12-04 05:16:39
+71,baseline-3,What is the axial tilt of Uranus?,ollama/llama3.2:3b,6.82e-05,19.240081548690796,1.0,0,2026-12-04 05:16:58
+72,baseline-3,How long does Neptune take to orbit the Sun?,ollama/llama3.2:3b,6.950000000000001e-05,20.17872905731201,1.0,0,2026-12-04 05:17:18
+73,baseline-3,Why is Venus hotter than Mercury?,ollama/llama3.2:3b,7.75e-05,12.865592241287231,1.0,0,2026-12-04 05:17:31
+74,baseline-3,Compare the colours of Uranus and Neptune and explain the difference.,ollama/llama3.2:3b,8.240000000000001e-05,14.285191297531128,0.8333333333333334,0,2026-12-04 05:17:45
+75,baseline-3,Why did the asteroid belt not form a planet?,ollama/llama3.2:3b,7.9e-05,23.82889676094055,1.0,0,2026-12-04 05:18:09
+76,baseline-3,Why are the inner planets rocky while the outer planets are gas-rich?,ollama/llama3.2:3b,7.360000000000001e-05,21.00956082344055,0.375,0,2026-12-04 05:18:30
+77,baseline-3,Why does Earth have predictable seasons?,ollama/llama3.2:3b,8.360000000000001e-05,23.460564613342285,1.0,0,2026-12-04 05:18:54
+78,baseline-3,Why does Neptune have such fast winds despite receiving so little sunlight?,ollama/llama3.2:3b,7.16e-05,10.492380380630493,1.0,0,2026-12-04 05:19:04
+79,baseline-3,What is the length of Mercury's orbital period?,ollama/llama3.2:3b,6.55e-05,13.70301079750061,1.0,0,2026-12-04 05:19:18
+80,baseline-3,What share of the Solar System's mass is the Sun?,ollama/llama3.2:3b,6.43e-05,11.414337873458862,1.0,0,2026-12-04 05:19:29
+81,baseline-3,How hot is the surface of Venus on average?,ollama/llama3.2:3b,6.49e-05,8.901111364364624,1.0,0,2026-12-04 05:19:38
+82,baseline-3,What is Saturn's moon count?,ollama/llama3.2:3b,6.740000000000001e-05,9.015155792236328,1.0,0,2026-12-04 05:19:47
+83,baseline-3,What is the number of known moons Jupiter has?,ollama/llama3.2:3b,6.870000000000002e-05,8.515957117080688,1.0,0,2026-12-04 05:19:56
+84,baseline-3,Which moon is the biggest in the Solar System?,ollama/llama3.2:3b,8.150000000000002e-05,12.207666158676147,1.0,0,2026-12-04 05:20:08
+85,baseline-3,What is the height of Olympus Mons?,ollama/llama3.2:3b,6.84e-05,14.622905015945435,1.0,0,2026-12-04 05:20:23
+86,baseline-3,By how many degrees is Uranus tilted on its axis?,ollama/llama3.2:3b,6.500000000000001e-05,8.560717105865479,1.0,0,2026-12-04 05:20:31
+87,baseline-3,How long is Neptune's orbital period?,ollama/llama3.2:3b,6.99e-05,4.84439492225647,1.0,0,2026-12-04 05:20:36
+88,baseline-3,What makes Venus hotter than Mercury?,ollama/llama3.2:3b,7.55e-05,10.435215711593628,1.0,0,2026-12-04 05:20:47
+89,baseline-3,Why do Uranus and Neptune differ in colour?,ollama/llama3.2:3b,8.13e-05,14.325706005096436,0.8333333333333334,0,2026-12-04 05:21:01
+90,baseline-3,Why didn't the asteroid belt become a planet?,ollama/llama3.2:3b,8.02e-05,9.02461051940918,1.0,0,2026-12-04 05:21:10
+91,baseline-3,What explains the rocky inner planets and the gas-rich outer planets?,ollama/llama3.2:3b,6.31e-05,20.25917363166809,0.125,0,2026-12-04 05:21:30
+92,baseline-3,What gives Earth regular seasons?,ollama/llama3.2:3b,6.37e-05,14.873170852661133,1.0,0,2026-12-04 05:21:45
+93,baseline-3,How can Neptune have such fast winds with so little sunlight?,ollama/llama3.2:3b,7.790000000000001e-05,7.677380084991455,1.0,0,2026-12-04 05:21:53
+94,cache-1,How long does Mercury take to orbit the Sun?,ollama/llama3.2:3b,6.18e-05,31.76672649383545,1.0,0,2026-12-04 05:29:23
+95,cache-1,What percentage of the Solar System's mass does the Sun hold?,ollama/llama3.2:3b,7.26e-05,20.00685143470764,1.0,0,2026-12-04 05:29:44
+96,cache-1,What is the average surface temperature of Venus?,ollama/llama3.2:3b,6.16e-05,18.218549251556396,1.0,0,2026-12-04 05:30:02
+97,cache-1,How many moons does Saturn have?,ollama/llama3.2:3b,7.000000000000001e-05,20.62666368484497,1.0,0,2026-12-04 05:30:22
+98,cache-1,How many known moons does Jupiter have?,ollama/llama3.2:3b,6.850000000000001e-05,19.213943481445312,1.0,0,2026-12-04 05:30:42
+99,cache-1,What is the largest moon in the Solar System?,ollama/llama3.2:3b,8.510000000000001e-05,13.220720052719116,1.0,0,2026-12-04 05:30:55
+100,cache-1,How tall is Olympus Mons on Mars?,ollama/llama3.2:3b,6.92e-05,19.14683437347412,1.0,0,2026-12-04 05:31:14
+101,cache-1,What is the axial tilt of Uranus?,ollama/llama3.2:3b,6.82e-05,19.86449956893921,1.0,0,2026-12-04 05:31:34
+102,cache-1,How long does Neptune take to orbit the Sun?,ollama/llama3.2:3b,6.950000000000001e-05,21.624066829681396,1.0,0,2026-12-04 05:31:56
+103,cache-1,Why is Venus hotter than Mercury?,ollama/llama3.2:3b,7.75e-05,13.283003807067871,1.0,0,2026-12-04 05:32:09
+104,cache-1,Compare the colours of Uranus and Neptune and explain the difference.,ollama/llama3.2:3b,8.240000000000001e-05,14.010342836380005,0.8333333333333334,0,2026-12-04 05:32:23
+105,cache-1,Why did the asteroid belt not form a planet?,ollama/llama3.2:3b,7.9e-05,23.237704753875732,1.0,0,2026-12-04 05:32:46
+106,cache-1,Why are the inner planets rocky while the outer planets are gas-rich?,ollama/llama3.2:3b,7.360000000000001e-05,21.33093762397766,0.375,0,2026-12-04 05:33:08
+107,cache-1,Why does Earth have predictable seasons?,ollama/llama3.2:3b,8.360000000000001e-05,24.31582498550415,1.0,0,2026-12-04 05:33:32
+108,cache-1,Why does Neptune have such fast winds despite receiving so little sunlight?,ollama/llama3.2:3b,7.16e-05,10.64067554473877,1.0,0,2026-12-04 05:33:43
+109,cache-1,What is the length of Mercury's orbital period?,ollama/llama3.2:3b,6.55e-05,15.120449781417847,1.0,0,2026-12-04 05:33:58
+110,cache-1,What share of the Solar System's mass is the Sun?,cache,0.0,0.02879953384399414,1.0,1,2026-12-04 05:33:58
+111,cache-1,How hot is the surface of Venus on average?,cache,0.0,0.03056025505065918,1.0,1,2026-12-04 05:33:58
+112,cache-1,What is Saturn's moon count?,ollama/llama3.2:3b,6.740000000000001e-05,9.725001573562622,1.0,0,2026-12-04 05:34:08
+113,cache-1,What is the number of known moons Jupiter has?,cache,0.0,0.031278371810913086,1.0,1,2026-12-04 05:34:08
+114,cache-1,Which moon is the biggest in the Solar System?,cache,0.0,0.03285670280456543,1.0,1,2026-12-04 05:34:08
+115,cache-1,What is the height of Olympus Mons?,ollama/llama3.2:3b,6.84e-05,15.950313568115234,1.0,0,2026-12-04 05:34:24
+116,cache-1,By how many degrees is Uranus tilted on its axis?,cache,0.0,0.03151893615722656,1.0,1,2026-12-04 05:34:24
+117,cache-1,How long is Neptune's orbital period?,ollama/llama3.2:3b,6.99e-05,4.7762978076934814,1.0,0,2026-12-04 05:34:29
+118,cache-1,What makes Venus hotter than Mercury?,cache,0.0,0.022243738174438477,1.0,1,2026-12-04 05:34:29
+119,cache-1,Why do Uranus and Neptune differ in colour?,cache,0.0,0.022807598114013672,0.8333333333333334,1,2026-12-04 05:34:29
+120,cache-1,Why didn't the asteroid belt become a planet?,cache,0.0,0.032419681549072266,1.0,1,2026-12-04 05:34:29
+121,cache-1,What explains the rocky inner planets and the gas-rich outer planets?,cache,0.0,0.02226877212524414,0.375,1,2026-12-04 05:34:29
+122,cache-1,What gives Earth regular seasons?,cache,0.0,0.01806187629699707,1.0,1,2026-12-04 05:34:29
+123,cache-1,How can Neptune have such fast winds with so little sunlight?,cache,0.0,0.019731998443603516,1.0,1,2026-12-04 05:34:29
+124,small-1,How long does Mercury take to orbit the Sun?,ollama/llama3.2:1b,3.065e-05,28.41301679611206,1.0,0,2026-12-04 06:11:58
+125,small-1,What percentage of the Solar System's mass does the Sun hold?,ollama/llama3.2:1b,3.6200000000000006e-05,20.239975214004517,0.0,0,2026-12-04 06:12:18
+126,small-1,What is the average surface temperature of Venus?,ollama/llama3.2:1b,3.0900000000000006e-05,17.877580165863037,0.0,0,2026-12-04 06:12:36
+127,small-1,How many moons does Saturn have?,ollama/llama3.2:1b,3.44e-05,19.98221206665039,1.0,0,2026-12-04 06:12:56
+128,small-1,How many known moons does Jupiter have?,ollama/llama3.2:1b,3.52e-05,19.833197832107544,1.0,0,2026-12-04 06:13:16
+129,small-1,What is the largest moon in the Solar System?,ollama/llama3.2:1b,3.7800000000000004e-05,9.665947437286377,0.0,0,2026-12-04 06:13:25
+130,small-1,How tall is Olympus Mons on Mars?,ollama/llama3.2:1b,3.3600000000000004e-05,19.885497093200684,1.0,0,2026-12-04 06:13:45
+131,small-1,What is the axial tilt of Uranus?,ollama/llama3.2:1b,3.38e-05,19.74208903312683,1.0,0,2026-12-04 06:14:05
+132,small-1,How long does Neptune take to orbit the Sun?,ollama/llama3.2:1b,3.375e-05,19.251458406448364,1.0,0,2026-12-04 06:14:24
+133,small-1,Why is Venus hotter than Mercury?,ollama/llama3.2:1b,3.66e-05,11.371960401535034,1.0,0,2026-12-04 06:14:36
+134,small-1,Compare the colours of Uranus and Neptune and explain the difference.,ollama/llama3.2:1b,3.55e-05,10.41597294807434,0.5,0,2026-12-04 06:14:46
+135,small-1,Why did the asteroid belt not form a planet?,ollama/llama3.2:1b,3.38e-05,20.32852268218994,0.0,0,2026-12-04 06:15:06
+136,small-1,Why are the inner planets rocky while the outer planets are gas-rich?,ollama/llama3.2:1b,2.3900000000000005e-05,13.631062269210815,0.0,0,2026-12-04 06:15:20
+137,small-1,Why does Earth have predictable seasons?,ollama/llama3.2:1b,3.9300000000000007e-05,22.508208513259888,1.0,0,2026-12-04 06:15:43
+138,small-1,Why does Neptune have such fast winds despite receiving so little sunlight?,ollama/llama3.2:1b,3.3100000000000005e-05,8.837263822555542,0.0,0,2026-12-04 06:15:52
+139,cache-2,How long does Mercury take to orbit the Sun?,ollama/llama3.2:3b,6.18e-05,31.651057243347168,1.0,0,2026-12-05 05:42:50
+140,cache-2,What percentage of the Solar System's mass does the Sun hold?,ollama/llama3.2:3b,7.26e-05,18.62757897377014,1.0,0,2026-12-05 05:43:09
+141,cache-2,What is the average surface temperature of Venus?,ollama/llama3.2:3b,6.16e-05,17.175736665725708,1.0,0,2026-12-05 05:43:26
+142,cache-2,How many moons does Saturn have?,ollama/llama3.2:3b,7.000000000000001e-05,19.820599794387817,1.0,0,2026-12-05 05:43:46
+143,cache-2,How many known moons does Jupiter have?,ollama/llama3.2:3b,6.850000000000001e-05,19.15047597885132,1.0,0,2026-12-05 05:44:05
+144,cache-2,What is the largest moon in the Solar System?,ollama/llama3.2:3b,8.510000000000001e-05,13.129769325256348,1.0,0,2026-12-05 05:44:19
+145,cache-2,How tall is Olympus Mons on Mars?,ollama/llama3.2:3b,6.92e-05,19.57469630241394,1.0,0,2026-12-05 05:44:38
+146,cache-2,What is the axial tilt of Uranus?,ollama/llama3.2:3b,6.82e-05,19.106044054031372,1.0,0,2026-12-05 05:44:57
+147,cache-2,How long does Neptune take to orbit the Sun?,ollama/llama3.2:3b,6.950000000000001e-05,20.006940126419067,1.0,0,2026-12-05 05:45:17
+148,cache-2,Why is Venus hotter than Mercury?,ollama/llama3.2:3b,7.75e-05,12.467515707015991,1.0,0,2026-12-05 05:45:30
+149,cache-2,Compare the colours of Uranus and Neptune and explain the difference.,ollama/llama3.2:3b,8.240000000000001e-05,13.907742500305176,0.8333333333333334,0,2026-12-05 05:45:44
+150,cache-2,Why did the asteroid belt not form a planet?,ollama/llama3.2:3b,7.9e-05,22.88588833808899,1.0,0,2026-12-05 05:46:07
+151,cache-2,Why are the inner planets rocky while the outer planets are gas-rich?,ollama/llama3.2:3b,7.360000000000001e-05,21.26509666442871,0.375,0,2026-12-05 05:46:28
+152,cache-2,Why does Earth have predictable seasons?,ollama/llama3.2:3b,8.360000000000001e-05,26.55555272102356,1.0,0,2026-12-05 05:46:55
+153,cache-2,Why does Neptune have such fast winds despite receiving so little sunlight?,ollama/llama3.2:3b,7.16e-05,11.499877691268921,1.0,0,2026-12-05 05:47:06
+154,cache-2,What is the length of Mercury's orbital period?,ollama/llama3.2:3b,6.55e-05,14.914802312850952,1.0,0,2026-12-05 05:47:21
+155,cache-2,What share of the Solar System's mass is the Sun?,ollama/llama3.2:3b,6.43e-05,12.43422532081604,1.0,0,2026-12-05 05:47:34
+156,cache-2,How hot is the surface of Venus on average?,cache,0.0,0.04133343696594238,1.0,1,2026-12-05 05:47:34
+157,cache-2,What is Saturn's moon count?,ollama/llama3.2:3b,6.740000000000001e-05,9.689970016479492,1.0,0,2026-12-05 05:47:43
+158,cache-2,What is the number of known moons Jupiter has?,cache,0.0,0.06971311569213867,1.0,1,2026-12-05 05:47:44
+159,cache-2,Which moon is the biggest in the Solar System?,cache,0.0,0.06500077247619629,1.0,1,2026-12-05 05:47:44
+160,cache-2,What is the height of Olympus Mons?,cache,0.0,0.02624034881591797,1.0,1,2026-12-05 05:47:44
+161,cache-2,By how many degrees is Uranus tilted on its axis?,cache,0.0,0.0337064266204834,1.0,1,2026-12-05 05:47:44
+162,cache-2,How long is Neptune's orbital period?,ollama/llama3.2:3b,6.99e-05,5.433216094970703,1.0,0,2026-12-05 05:47:49
+163,cache-2,What makes Venus hotter than Mercury?,cache,0.0,0.0265958309173584,1.0,1,2026-12-05 05:47:49
+164,cache-2,Why do Uranus and Neptune differ in colour?,cache,0.0,0.036890268325805664,0.8333333333333334,1,2026-12-05 05:47:49
+165,cache-2,Why didn't the asteroid belt become a planet?,cache,0.0,0.04276442527770996,1.0,1,2026-12-05 05:47:49
+166,cache-2,What explains the rocky inner planets and the gas-rich outer planets?,cache,0.0,0.04142045974731445,0.375,1,2026-12-05 05:47:49
+167,cache-2,What gives Earth regular seasons?,ollama/llama3.2:3b,6.37e-05,13.156407117843628,1.0,0,2026-12-05 05:48:03
+168,cache-2,How can Neptune have such fast winds with so little sunlight?,cache,0.0,0.06114482879638672,1.0,1,2026-12-05 05:48:03
