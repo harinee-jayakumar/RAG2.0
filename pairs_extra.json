@@ -1,0 +1,35 @@
+﻿{
+  "paraphrase": [
+    ["How long does Mercury take to orbit the Sun?", "What is the length of Mercury's orbital period?"],
+    ["How many moons does Saturn have?", "What is Saturn's moon count?"],
+    ["How tall is Olympus Mons on Mars?", "What is the height of Olympus Mons?"],
+    ["How long does Neptune take to orbit the Sun?", "How long is Neptune's orbital period?"],
+    ["What is the diameter of Jupiter?", "How wide is Jupiter?"],
+    ["How far is Earth from the Sun?", "What is Earth's distance from the Sun in AU?"],
+    ["Which planet is the largest?", "What is the biggest planet in the Solar System?"],
+    ["What is the Great Red Spot?", "Can you tell me what the Great Red Spot is?"],
+    ["How old is the Solar System?", "When did the Solar System form?"],
+    ["What is Venus's atmosphere made of?", "Which gas makes up most of Venus's atmosphere?"],
+    ["How many moons does Uranus have?", "What is the number of known moons of Uranus?"],
+    ["What is the Kuiper Belt?", "Can you explain what the Kuiper Belt is?"],
+    ["Why does Earth have seasons?", "What causes the seasons on Earth?"],
+    ["How fast are Neptune's winds?", "What speed do the winds on Neptune reach?"],
+    ["What is the Oort Cloud?", "Describe the Oort Cloud."]
+  ],
+  "near_miss": [
+    ["How long does Venus take to orbit the Sun?", "How long does Earth take to orbit the Sun?"],
+    ["What is the diameter of Earth?", "What is the diameter of Mars?"],
+    ["How many moons does Neptune have?", "How many moons does Uranus have?"],
+    ["What is the surface temperature of Mercury?", "What is the surface temperature of Venus?"],
+    ["How far is Saturn from the Sun?", "How far is Neptune from the Sun?"],
+    ["What is Titan's atmosphere made of?", "What is Mars's atmosphere made of?"],
+    ["What is Europa known for?", "What is Io known for?"],
+    ["Which planet is the largest?", "Which planet is the smallest?"],
+    ["How long is a day on Venus?", "How long is a year on Venus?"],
+    ["How hot does Mercury get during the day?", "How cold does Mercury get at night?"],
+    ["What is the tallest volcano on Mars?", "What is the longest canyon on Mars?"],
+    ["How many Earth years does Uranus take to orbit?", "How many Earth years does Neptune take to orbit?"],
+    ["What is the Kuiper Belt?", "What is the Oort Cloud?"],
+    ["How long does Jupiter take to rotate?", "How long does Jupiter take to orbit the Sun?"]
+  ]
+}
