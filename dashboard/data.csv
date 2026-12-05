@@ -119,3 +119,123 @@ id,run_id,query,model,cost,latency,quality,cache_hit,timestamp
 166,cache-2,What explains the rocky inner planets and the gas-rich outer planets?,cache,0.0,0.04142045974731445,0.375,1,2026-12-05 05:47:49
 167,cache-2,What gives Earth regular seasons?,ollama/llama3.2:3b,6.37e-05,13.156407117843628,1.0,0,2026-12-05 05:48:03
 168,cache-2,How can Neptune have such fast winds with so little sunlight?,cache,0.0,0.06114482879638672,1.0,1,2026-12-05 05:48:03
+415,baseline-4,How long does Mercury take to orbit the Sun?,ollama/llama3.2:3b,4.4500000000000004e-05,21.808253288269043,1.0,0,2026-12-05 16:22:49
+416,baseline-4,What percentage of the Solar System's mass does the Sun hold?,ollama/llama3.2:3b,5.4800000000000004e-05,11.14475965499878,1.0,0,2026-12-05 16:23:01
+417,baseline-4,What is the average surface temperature of Venus?,ollama/llama3.2:3b,5.7600000000000004e-05,13.243736028671265,1.0,0,2026-12-05 16:23:14
+418,baseline-4,How many moons does Saturn have?,ollama/llama3.2:3b,4.64e-05,11.276116609573364,1.0,0,2026-12-05 16:23:25
+419,baseline-4,How many known moons does Jupiter have?,ollama/llama3.2:3b,5.1200000000000004e-05,12.459501266479492,1.0,0,2026-12-05 16:23:38
+420,baseline-4,How tall is Olympus Mons on Mars?,ollama/llama3.2:3b,5.920000000000001e-05,13.482446193695068,1.0,0,2026-12-05 16:23:51
+421,baseline-4,What is the axial tilt of Uranus?,ollama/llama3.2:3b,5.35e-05,12.108834743499756,1.0,0,2026-12-05 16:24:03
+422,baseline-4,How long does Neptune take to orbit the Sun?,ollama/llama3.2:3b,5.8e-05,14.060903310775757,1.0,0,2026-12-05 16:24:17
+423,baseline-4,Why is Venus hotter than Mercury?,ollama/llama3.2:3b,5.16e-05,5.3316426277160645,0.0,0,2026-12-05 16:24:23
+424,baseline-4,Why does Neptune have such fast winds despite receiving so little sunlight?,ollama/llama3.2:3b,7.16e-05,8.554218053817749,1.0,0,2026-12-05 16:24:31
+425,baseline-4,What is the temperature of the Sun's core?,ollama/llama3.2:3b,4.8100000000000004e-05,14.338150024414062,1.0,0,2026-12-05 16:24:46
+426,baseline-4,How long does sunlight take to reach Earth?,ollama/llama3.2:3b,3.8e-05,11.07726502418518,1.0,0,2026-12-05 16:24:57
+427,baseline-4,What is the average distance from Earth to the Moon?,ollama/llama3.2:3b,3.99e-05,11.345722913742065,0.0,0,2026-12-05 16:25:08
+428,baseline-4,When did Apollo 11 land on the Moon?,ollama/llama3.2:3b,4.05e-05,13.215543031692505,1.0,0,2026-12-05 16:25:21
+429,baseline-4,Why does the same side of the Moon always face Earth?,ollama/llama3.2:3b,5.95e-05,18.59017014503479,0.0,0,2026-12-05 16:25:40
+430,baseline-4,How many active volcanoes does Io have?,ollama/llama3.2:3b,5.9300000000000005e-05,17.054831981658936,1.0,0,2026-12-05 16:25:57
+431,baseline-4,How does the size of Ganymede compare with Mercury?,ollama/llama3.2:3b,5.94e-05,17.086609363555908,1.0,0,2026-12-05 16:26:14
+432,baseline-4,What is the surface temperature of Titan?,ollama/llama3.2:3b,5.17e-05,15.034397840499878,1.0,0,2026-12-05 16:26:29
+433,baseline-4,Why is Enceladus of interest in the search for life?,ollama/llama3.2:3b,5.47e-05,14.941524028778076,0.36363636363636365,0,2026-12-05 16:26:44
+434,baseline-4,When did Curiosity land on Mars?,ollama/llama3.2:3b,4.18e-05,11.787171363830566,1.0,0,2026-12-05 16:26:56
+435,baseline-4,How many flights did the Ingenuity helicopter make?,ollama/llama3.2:3b,3.970000000000001e-05,11.167001962661743,1.0,0,2026-12-05 16:27:07
+436,baseline-4,How long did Opportunity operate compared with its planned 90 days?,ollama/llama3.2:3b,4.69e-05,13.551422595977783,1.0,0,2026-12-05 16:27:20
+437,baseline-4,How long does Halley's Comet take to orbit the Sun?,ollama/llama3.2:3b,5.39e-05,15.291876792907715,1.0,0,2026-12-05 16:27:36
+438,baseline-4,Why do comet tails point away from the Sun?,ollama/llama3.2:3b,6.24e-05,17.85888385772705,1.0,0,2026-12-05 16:27:54
+439,baseline-4,When did New Horizons fly past Pluto?,ollama/llama3.2:3b,3.3e-05,10.226774215698242,1.0,0,2026-12-05 16:28:04
+440,baseline-4,Why is Pluto classified as a dwarf planet?,ollama/llama3.2:3b,4.78e-05,13.29632019996643,1.0,0,2026-12-05 16:28:17
+441,baseline-4,When did Voyager 1 enter interstellar space?,ollama/llama3.2:3b,5.25e-05,13.02048110961914,1.0,0,2026-12-05 16:28:30
+442,baseline-4,Why has the Oort Cloud never been observed directly?,ollama/llama3.2:3b,6.55e-05,16.67012667655945,0.5,0,2026-12-05 16:28:47
+443,baseline-4,When was Sputnik 1 launched?,ollama/llama3.2:3b,4.49e-05,11.847957849502563,1.0,0,2026-12-05 16:28:59
+444,baseline-4,Why did Mars end up so small?,ollama/llama3.2:3b,6.290000000000001e-05,11.405897378921509,1.0,0,2026-12-05 16:29:10
+445,baseline-4,What is the length of Mercury's orbital period?,ollama/llama3.2:3b,5.410000000000001e-05,9.786595344543457,1.0,0,2026-12-05 16:29:20
+446,baseline-4,What share of the Solar System's mass is the Sun?,ollama/llama3.2:3b,6.05e-05,6.989503383636475,1.0,0,2026-12-05 16:29:27
+447,baseline-4,How hot is the surface of Venus on average?,ollama/llama3.2:3b,6.0100000000000004e-05,9.658825397491455,1.0,0,2026-12-05 16:29:37
+448,baseline-4,What is Saturn's moon count?,ollama/llama3.2:3b,4.8500000000000007e-05,7.728558301925659,1.0,0,2026-12-05 16:29:44
+449,baseline-4,What is the number of known moons Jupiter has?,ollama/llama3.2:3b,5.14e-05,13.246890783309937,1.0,0,2026-12-05 16:29:58
+450,baseline-4,What is the height of Olympus Mons?,ollama/llama3.2:3b,4.830000000000001e-05,8.681872367858887,1.0,0,2026-12-05 16:30:06
+451,baseline-4,By how many degrees is Uranus tilted on its axis?,ollama/llama3.2:3b,5.38e-05,3.281310796737671,1.0,0,2026-12-05 16:30:10
+452,baseline-4,How long is Neptune's orbital period?,ollama/llama3.2:3b,6.25e-05,5.4771788120269775,1.0,0,2026-12-05 16:30:15
+453,baseline-4,What makes Venus hotter than Mercury?,ollama/llama3.2:3b,6.870000000000002e-05,14.006626605987549,1.0,0,2026-12-05 16:30:29
+454,baseline-4,How can Neptune have such fast winds with so little sunlight?,ollama/llama3.2:3b,7.790000000000001e-05,10.893186330795288,1.0,0,2026-12-05 16:30:40
+455,baseline-4,How hot is the core of the Sun?,ollama/llama3.2:3b,4.8400000000000004e-05,3.876164197921753,1.0,0,2026-12-05 16:30:44
+456,baseline-4,How many minutes does it take for light from the Sun to get to Earth?,ollama/llama3.2:3b,4.3100000000000004e-05,6.963830471038818,1.0,0,2026-12-05 16:30:51
+457,baseline-4,How far away is the Moon from Earth on average?,ollama/llama3.2:3b,4.24e-05,6.5134546756744385,1.0,0,2026-12-05 16:30:57
+458,baseline-4,On what date did Apollo 11 touch down on the Moon?,ollama/llama3.2:3b,4.08e-05,6.446544647216797,1.0,0,2026-12-05 16:31:04
+459,baseline-4,What makes the Moon always show Earth the same face?,ollama/llama3.2:3b,6.21e-05,12.885785818099976,0.0,0,2026-12-05 16:31:17
+460,baseline-4,How many volcanoes are active on Io?,ollama/llama3.2:3b,5.81e-05,3.064948558807373,1.0,0,2026-12-05 16:31:20
+461,baseline-4,Is Ganymede bigger or smaller than Mercury?,ollama/llama3.2:3b,5.0400000000000005e-05,1.7669987678527832,0.0,0,2026-12-05 16:31:22
+462,baseline-4,How cold is the surface of Titan?,ollama/llama3.2:3b,6.43e-05,6.961572885513306,1.0,0,2026-12-05 16:31:29
+463,baseline-4,What makes Enceladus a target for finding life?,ollama/llama3.2:3b,6.46e-05,10.221404790878296,0.36363636363636365,0,2026-12-05 16:31:39
+464,baseline-4,On what date did Curiosity touch down on Mars?,ollama/llama3.2:3b,3.85e-05,3.012007713317871,0.0,0,2026-12-05 16:31:42
+465,baseline-4,How many times did Ingenuity fly?,ollama/llama3.2:3b,3.9500000000000005e-05,1.4450488090515137,1.0,0,2026-12-05 16:31:43
+466,baseline-4,How long did Opportunity last compared with the planned 90-day mission?,ollama/llama3.2:3b,4.89e-05,8.353126525878906,1.0,0,2026-12-05 16:31:52
+467,baseline-4,What is the orbital period of Halley's Comet?,ollama/llama3.2:3b,4.52e-05,5.320035934448242,1.0,0,2026-12-05 16:31:57
+468,baseline-4,What makes a comet's tail point away from the Sun?,ollama/llama3.2:3b,5.8200000000000005e-05,3.215867280960083,1.0,0,2026-12-05 16:32:00
+469,baseline-4,On what date did New Horizons pass Pluto?,ollama/llama3.2:3b,3.3100000000000005e-05,1.4340929985046387,1.0,0,2026-12-05 16:32:02
+470,baseline-4,Why was Pluto reclassified as a dwarf planet?,ollama/llama3.2:3b,5.84e-05,8.312499284744263,1.0,0,2026-12-05 16:32:10
+471,baseline-4,In what year did Voyager 1 reach interstellar space?,ollama/llama3.2:3b,4.63e-05,3.0932633876800537,1.0,0,2026-12-05 16:32:13
+472,baseline-4,Why can't astronomers see the Oort Cloud directly?,ollama/llama3.2:3b,6.960000000000001e-05,7.571671962738037,0.5,0,2026-12-05 16:32:21
+473,baseline-4,On what date did Sputnik 1 go into orbit?,ollama/llama3.2:3b,4.13e-05,7.32344913482666,0.0,0,2026-12-05 16:32:28
+474,baseline-4,What explains the small size of Mars?,ollama/llama3.2:3b,5.2600000000000005e-05,8.765931367874146,0.0,0,2026-12-05 16:32:37
+475,cache-3,How long does Mercury take to orbit the Sun?,ollama/llama3.2:3b,4.4500000000000004e-05,12.40263319015503,1.0,0,2026-12-05 16:33:30
+476,cache-3,What percentage of the Solar System's mass does the Sun hold?,ollama/llama3.2:3b,5.4800000000000004e-05,3.9302680492401123,1.0,0,2026-12-05 16:33:34
+477,cache-3,What is the average surface temperature of Venus?,ollama/llama3.2:3b,5.7600000000000004e-05,4.999229192733765,1.0,0,2026-12-05 16:33:39
+478,cache-3,How many moons does Saturn have?,ollama/llama3.2:3b,4.64e-05,6.115814447402954,1.0,0,2026-12-05 16:33:45
+479,cache-3,How many known moons does Jupiter have?,ollama/llama3.2:3b,5.1200000000000004e-05,3.1433002948760986,1.0,0,2026-12-05 16:33:49
+480,cache-3,How tall is Olympus Mons on Mars?,ollama/llama3.2:3b,5.920000000000001e-05,10.289611339569092,1.0,0,2026-12-05 16:33:59
+481,cache-3,What is the axial tilt of Uranus?,ollama/llama3.2:3b,5.67e-05,4.077975749969482,1.0,0,2026-12-05 16:34:03
+482,cache-3,How long does Neptune take to orbit the Sun?,ollama/llama3.2:3b,5.8e-05,4.476380348205566,1.0,0,2026-12-05 16:34:08
+483,cache-3,Why is Venus hotter than Mercury?,ollama/llama3.2:3b,5.16e-05,3.3701870441436768,0.0,0,2026-12-05 16:34:11
+484,cache-3,Why does Neptune have such fast winds despite receiving so little sunlight?,ollama/llama3.2:3b,7.16e-05,8.324602842330933,1.0,0,2026-12-05 16:34:20
+485,cache-3,What is the temperature of the Sun's core?,ollama/llama3.2:3b,4.8100000000000004e-05,4.229055643081665,1.0,0,2026-12-05 16:34:24
+486,cache-3,How long does sunlight take to reach Earth?,ollama/llama3.2:3b,3.8e-05,6.303041219711304,1.0,0,2026-12-05 16:34:30
+487,cache-3,What is the average distance from Earth to the Moon?,ollama/llama3.2:3b,3.99e-05,6.88384222984314,0.0,0,2026-12-05 16:34:37
+488,cache-3,When did Apollo 11 land on the Moon?,ollama/llama3.2:3b,4.05e-05,7.4168314933776855,1.0,0,2026-12-05 16:34:44
+489,cache-3,Why does the same side of the Moon always face Earth?,ollama/llama3.2:3b,5.95e-05,13.46935749053955,0.0,0,2026-12-05 16:34:58
+490,cache-3,How many active volcanoes does Io have?,ollama/llama3.2:3b,5.9300000000000005e-05,3.587343692779541,1.0,0,2026-12-05 16:35:02
+491,cache-3,How does the size of Ganymede compare with Mercury?,ollama/llama3.2:3b,5.94e-05,4.5190112590789795,1.0,0,2026-12-05 16:35:06
+492,cache-3,What is the surface temperature of Titan?,ollama/llama3.2:3b,5.17e-05,4.192251205444336,1.0,0,2026-12-05 16:35:11
+493,cache-3,Why is Enceladus of interest in the search for life?,ollama/llama3.2:3b,5.47e-05,7.529326438903809,0.36363636363636365,0,2026-12-05 16:35:18
+494,cache-3,When did Curiosity land on Mars?,ollama/llama3.2:3b,3.94e-05,3.560903310775757,1.0,0,2026-12-05 16:35:22
+495,cache-3,How many flights did the Ingenuity helicopter make?,ollama/llama3.2:3b,3.970000000000001e-05,1.7571086883544922,1.0,0,2026-12-05 16:35:24
+496,cache-3,How long did Opportunity operate compared with its planned 90 days?,ollama/llama3.2:3b,4.69e-05,9.558154821395874,1.0,0,2026-12-05 16:35:33
+497,cache-3,How long does Halley's Comet take to orbit the Sun?,ollama/llama3.2:3b,5.39e-05,8.312286853790283,1.0,0,2026-12-05 16:35:42
+498,cache-3,Why do comet tails point away from the Sun?,ollama/llama3.2:3b,6.24e-05,5.8203794956207275,1.0,0,2026-12-05 16:35:47
+499,cache-3,When did New Horizons fly past Pluto?,ollama/llama3.2:3b,3.3e-05,1.5769567489624023,1.0,0,2026-12-05 16:35:49
+500,cache-3,Why is Pluto classified as a dwarf planet?,ollama/llama3.2:3b,4.78e-05,5.545634746551514,1.0,0,2026-12-05 16:35:55
+501,cache-3,When did Voyager 1 enter interstellar space?,ollama/llama3.2:3b,5.25e-05,4.963746786117554,1.0,0,2026-12-05 16:36:00
+502,cache-3,Why has the Oort Cloud never been observed directly?,ollama/llama3.2:3b,6.55e-05,6.570042848587036,0.5,0,2026-12-05 16:36:06
+503,cache-3,When was Sputnik 1 launched?,ollama/llama3.2:3b,4.49e-05,8.439979553222656,1.0,0,2026-12-05 16:36:15
+504,cache-3,Why did Mars end up so small?,ollama/llama3.2:3b,6.290000000000001e-05,11.49941897392273,1.0,0,2026-12-05 16:36:26
+505,cache-3,What is the length of Mercury's orbital period?,ollama/llama3.2:3b,5.410000000000001e-05,9.757604360580444,1.0,0,2026-12-05 16:36:36
+506,cache-3,What share of the Solar System's mass is the Sun?,ollama/llama3.2:3b,6.05e-05,6.692704916000366,1.0,0,2026-12-05 16:36:43
+507,cache-3,How hot is the surface of Venus on average?,cache,0.0,0.01737523078918457,1.0,1,2026-12-05 16:36:43
+508,cache-3,What is Saturn's moon count?,ollama/llama3.2:3b,4.8500000000000007e-05,5.936466932296753,1.0,0,2026-12-05 16:36:49
+509,cache-3,What is the number of known moons Jupiter has?,cache,0.0,0.02166295051574707,1.0,1,2026-12-05 16:36:49
+510,cache-3,What is the height of Olympus Mons?,cache,0.0,0.02180647850036621,1.0,1,2026-12-05 16:36:49
+511,cache-3,By how many degrees is Uranus tilted on its axis?,cache,0.0,0.03768324851989746,1.0,1,2026-12-05 16:36:49
+512,cache-3,How long is Neptune's orbital period?,ollama/llama3.2:3b,6.25e-05,7.293099880218506,1.0,0,2026-12-05 16:36:56
+513,cache-3,What makes Venus hotter than Mercury?,ollama/llama3.2:3b,6.870000000000002e-05,9.000317811965942,1.0,0,2026-12-05 16:37:05
+514,cache-3,How can Neptune have such fast winds with so little sunlight?,cache,0.0,0.02718496322631836,1.0,1,2026-12-05 16:37:05
+515,cache-3,How hot is the core of the Sun?,cache,0.0,0.03384256362915039,1.0,1,2026-12-05 16:37:05
+516,cache-3,How many minutes does it take for light from the Sun to get to Earth?,cache,0.0,0.024937152862548828,1.0,1,2026-12-05 16:37:05
+517,cache-3,How far away is the Moon from Earth on average?,ollama/llama3.2:3b,4.24e-05,6.6263580322265625,1.0,0,2026-12-05 16:37:12
+518,cache-3,On what date did Apollo 11 touch down on the Moon?,cache,0.0,0.016854524612426758,1.0,1,2026-12-05 16:37:12
+519,cache-3,What makes the Moon always show Earth the same face?,ollama/llama3.2:3b,6.21e-05,11.385069847106934,0.0,0,2026-12-05 16:37:23
+520,cache-3,How many volcanoes are active on Io?,cache,0.0,0.02504730224609375,1.0,1,2026-12-05 16:37:23
+521,cache-3,Is Ganymede bigger or smaller than Mercury?,cache,0.0,0.029938936233520508,1.0,1,2026-12-05 16:37:24
+522,cache-3,How cold is the surface of Titan?,cache,0.0,0.031197071075439453,1.0,1,2026-12-05 16:37:24
+523,cache-3,What makes Enceladus a target for finding life?,cache,0.0,0.028199195861816406,0.36363636363636365,1,2026-12-05 16:37:24
+524,cache-3,On what date did Curiosity touch down on Mars?,cache,0.0,0.025099754333496094,1.0,1,2026-12-05 16:37:24
+525,cache-3,How many times did Ingenuity fly?,ollama/llama3.2:3b,3.9500000000000005e-05,3.167206048965454,1.0,0,2026-12-05 16:37:27
+526,cache-3,How long did Opportunity last compared with the planned 90-day mission?,ollama/llama3.2:3b,4.89e-05,8.8969886302948,1.0,0,2026-12-05 16:37:36
+527,cache-3,What is the orbital period of Halley's Comet?,ollama/llama3.2:3b,4.52e-05,5.5619957447052,1.0,0,2026-12-05 16:37:41
+528,cache-3,What makes a comet's tail point away from the Sun?,cache,0.0,0.02054142951965332,1.0,1,2026-12-05 16:37:41
+529,cache-3,On what date did New Horizons pass Pluto?,cache,0.0,0.02842402458190918,1.0,1,2026-12-05 16:37:41
+530,cache-3,Why was Pluto reclassified as a dwarf planet?,cache,0.0,0.023604631423950195,1.0,1,2026-12-05 16:37:41
+531,cache-3,In what year did Voyager 1 reach interstellar space?,cache,0.0,0.0263216495513916,1.0,1,2026-12-05 16:37:41
+532,cache-3,Why can't astronomers see the Oort Cloud directly?,ollama/llama3.2:3b,6.960000000000001e-05,7.237997770309448,0.5,0,2026-12-05 16:37:49
+533,cache-3,On what date did Sputnik 1 go into orbit?,cache,0.0,0.02403092384338379,1.0,1,2026-12-05 16:37:49
+534,cache-3,What explains the small size of Mars?,cache,0.0,0.027024269104003906,1.0,1,2026-12-05 16:37:49

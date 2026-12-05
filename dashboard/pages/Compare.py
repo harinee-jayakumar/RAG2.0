@@ -1,4 +1,4 @@
-﻿import os
+import os
 import pandas as pd
 import streamlit as st
 
@@ -10,7 +10,7 @@ st.caption("Model: llama3.2:3b via Ollama. Costs use assumed prices because Olla
 path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data.csv")
 df = pd.read_csv(path)
 runs = list(dict.fromkeys(df["run_id"]))
-default = [r for r in ("baseline-3", "cache-2") if r in runs]
+default = [r for r in ("baseline-4", "cache-3") if r in runs]
 picked = st.sidebar.multiselect("Runs to compare", runs, default=default)
 if not picked:
     st.info("Pick at least one run in the sidebar.")
@@ -28,6 +28,7 @@ def summarize(d):
 
 summary = df[df["run_id"].isin(picked)].groupby("run_id").apply(summarize).reindex(picked)
 st.subheader("Run summary")
+st.caption("Latency caution: in baseline-4 vs cache-3 the same model calls were also faster in the second run (about 10 s against 6.5 s), so the p50 and p95 gains come from the machine, not the cache. Rely on cost and hit rate, and on hits taking about 0.03 s.")
 st.dataframe(summary.style.format({
     "requests": "{:.0f}", "hit_rate": "{:.1%}", "avg_cost": "${:.7f}",
     "p50_latency_s": "{:.1f}", "p95_latency_s": "{:.1f}", "avg_quality": "{:.3f}"}),
@@ -68,3 +69,4 @@ st.write("A small model (llama3.2:1b) scored 0.67 on simple and 0.42 on complex 
 st.caption("Limitations: 30 requests per run, repeat traffic simulated with hand-written rewordings, "
            "so the hit rate is not a real-user figure. p95 is not improved, because the slowest "
            "requests are all model calls.")
+

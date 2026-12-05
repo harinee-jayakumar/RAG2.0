@@ -38,7 +38,9 @@ with st.sidebar:
         st.rerun()
 
 query = st.text_input("Ask a question about the Solar System")
-if st.button("Ask") and query.strip():
+if len(st.session_state.history) >= 10:
+    st.warning("Demo limit reached: 10 questions per visit.")
+if st.button("Ask") and query.strip() and len(st.session_state.history) < 10:
     with st.spinner("Thinking (a model call can take 10 to 30 seconds)..."):
         try:
             r = cached_answer(query.strip(), cache)
@@ -81,3 +83,5 @@ if not h.empty:
         "model call": h["latency_s"].where(h["result"] == "MISS", 0)}))
     st.dataframe(h[["result", "question", "latency_s", "cost", "answer"]],
                  use_container_width=True)
+
+
