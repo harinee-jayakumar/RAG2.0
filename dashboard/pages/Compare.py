@@ -1,12 +1,14 @@
-﻿import pandas as pd
+﻿import os
+import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="RAG cache dashboard", layout="wide")
-st.title("Semantic cache: cost and latency dashboard")
-st.caption("Corpus: solar system text. Model: llama3.2:3b via Ollama. "
-           "Costs use assumed prices because Ollama is free, so compare runs, not dollar amounts.")
+st.set_page_config(page_title="Compare runs", layout="wide")
+st.title("Baseline vs semantic cache")
+st.caption("Model: llama3.2:3b via Ollama. Costs use assumed prices because Ollama is free, "
+           "so compare runs, not dollar amounts.")
 
-df = pd.read_csv("dashboard/data.csv")
+path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data.csv")
+df = pd.read_csv(path)
 runs = list(dict.fromkeys(df["run_id"]))
 default = [r for r in ("baseline-3", "cache-2") if r in runs]
 picked = st.sidebar.multiselect("Runs to compare", runs, default=default)
@@ -50,15 +52,19 @@ right.bar_chart(summary[["p50_latency_s", "p95_latency_s"]])
 st.subheader("Latency per request")
 run = st.selectbox("Run", picked, index=len(picked) - 1)
 d = df[df["run_id"] == run].reset_index(drop=True)
-chart = pd.DataFrame({
+st.bar_chart(pd.DataFrame({
     "cache hit": d["latency"].where(d["cache_hit"] == 1, 0),
-    "model call": d["latency"].where(d["cache_hit"] == 0, 0),
-})
-st.bar_chart(chart)
+    "model call": d["latency"].where(d["cache_hit"] == 0, 0)}))
 
 st.subheader("Requests in this run")
 d["result"] = d["cache_hit"].map({1: "HIT", 0: "MISS"})
 st.dataframe(d[["result", "query", "latency", "cost", "quality"]], use_container_width=True)
 
+st.subheader("Routing (tested and rejected)")
+st.write("A small model (llama3.2:1b) scored 0.67 on simple and 0.42 on complex questions, versus "
+         "1.00 and 0.87 for llama3.2:3b. Estimated small-first routing with escalation lowered "
+         "quality from 0.95 to 0.86 and raised latency from 17.5 s to 22.7 s, so only the cache was kept.")
+
 st.caption("Limitations: 30 requests per run, repeat traffic simulated with hand-written rewordings, "
-           "so the hit rate is not a real-user figure.")
+           "so the hit rate is not a real-user figure. p95 is not improved, because the slowest "
+           "requests are all model calls.")

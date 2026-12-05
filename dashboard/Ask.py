@@ -12,11 +12,20 @@ st.caption("Model: llama3.2:3b via Ollama (runs locally). Cost uses assumed pric
 
 @st.cache_resource
 def load():
-    from cache import SemanticCache, cached_answer
-    from logging_db import log_request
-    return SemanticCache("cache_store.json"), cached_answer, log_request
+    try:
+        from cache import SemanticCache, cached_answer
+        from logging_db import log_request
+        return SemanticCache("cache_store.json"), cached_answer, log_request
+    except Exception:
+        return None
 
-cache, cached_answer, log_request = load()
+loaded = load()
+if loaded is None:
+    st.warning("The live pipeline isn't available in this environment. It needs the embedding "
+               "model and Ollama, which only run on the local machine. The Compare page "
+               "(sidebar) shows the measured results.")
+    st.stop()
+cache, cached_answer, log_request = loaded
 
 if "history" not in st.session_state:
     st.session_state.history = []
