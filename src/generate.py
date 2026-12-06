@@ -1,8 +1,9 @@
-﻿import time
+import time
 from dotenv import load_dotenv
 from litellm import completion
 from retrieve import build_index, retrieve
 from config import MODEL, PRICES
+from comparison import check_comparison
 
 load_dotenv()
 chunks, vectors = build_index()
@@ -26,6 +27,7 @@ def rag_pipeline(query, model=MODEL, k=3):
     resp = completion(model=model, messages=messages, num_retries=3, temperature=0, api_base="http://localhost:11434")
     latency = time.time() - start
 
+    answer_text, verification = check_comparison(query, resp.choices[0].message.content)
     in_tok = resp.usage.prompt_tokens
     out_tok = resp.usage.completion_tokens
     price = PRICES[model]
@@ -33,7 +35,8 @@ def rag_pipeline(query, model=MODEL, k=3):
 
     return {
         "query": query,
-        "answer": resp.choices[0].message.content,
+        "answer": answer_text,
+        "verification": verification,
         "model": model,
         "input_tokens": in_tok,
         "output_tokens": out_tok,

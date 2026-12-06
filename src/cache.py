@@ -2,6 +2,7 @@ import json, os, re, time
 import numpy as np
 from retrieve import model
 from guard import same_entities
+from comparison import check_comparison
 
 CORPUS_VERSION = "v2"        # bump this whenever documents are re-ingested
 THRESHOLD = 0.86             # chosen from the pair sweep (with the entity guard)
@@ -67,6 +68,8 @@ class SemanticCache:
         ans = result["answer"].strip()
         if is_refusal(ans):
             return False        # never cache refusals or empty answers
+        if result.get("verification") in ("corrected", "unverifiable"):
+            return False        # never cache a comparison answer that could not be verified
         self.vectors.append(np.asarray(q_vec, dtype=np.float32))
         self.entries.append({"result": result,
                              "query": query or result.get("query"),
@@ -82,6 +85,9 @@ def lookup(query, cache, threshold=THRESHOLD, version=None, ttl=TTL_SECONDS):
     q_vec = embed(query)
     entry, score = cache.nearest(q_vec, version, ttl, query)
     if entry is not None and score >= threshold:
+        _, status = check_comparison(query, entry["result"]["answer"])
+        if status in ("corrected", "unverifiable"):
+            return None, q_vec
         r = dict(entry["result"])
         r.update(query=query, model="cache", input_tokens=0, output_tokens=0,
                  cost=0.0, retrieval_latency=0.0, latency=time.time() - start,
