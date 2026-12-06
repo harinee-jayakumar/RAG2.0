@@ -38,7 +38,7 @@ if "history" not in st.session_state:
 
 with st.sidebar:
     st.write(f"Entries in cache: {len(cache.entries)}")
-    if not os.environ.get("DEMO_MODE") and st.button("Clear cache"):
+    if st.button("Clear cache"):
         cache.vectors, cache.entries = [], []
         cache._save()
         st.rerun()
