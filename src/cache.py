@@ -1,4 +1,4 @@
-﻿import json, os, re, time
+import json, os, re, time
 import numpy as np
 from retrieve import model
 from guard import same_entities
@@ -13,6 +13,15 @@ def normalize(q):
 
 def embed(q):
     return model.encode([normalize(q)], normalize_embeddings=True)[0]
+
+REFUSAL_PHRASES = ("i don't know", "i do not know", "does not provide", "doesn't provide",
+                   "does not contain", "doesn't contain", "not mentioned", "no information",
+                   "cannot answer", "can't answer", "unable to answer", "not enough information",
+                   "does not mention", "doesn't mention", "no mention")
+
+def is_refusal(ans):
+    a = ans.strip().lower()
+    return (not a) or any(p in a for p in REFUSAL_PHRASES)
 
 class SemanticCache:
     def __init__(self, path=None):
@@ -56,7 +65,7 @@ class SemanticCache:
 
     def store(self, q_vec, result, version=None, query=None):
         ans = result["answer"].strip()
-        if not ans or "i don't know" in ans.lower():
+        if is_refusal(ans):
             return False        # never cache refusals or empty answers
         self.vectors.append(np.asarray(q_vec, dtype=np.float32))
         self.entries.append({"result": result,
