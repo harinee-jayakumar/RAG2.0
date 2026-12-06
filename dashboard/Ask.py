@@ -1,4 +1,4 @@
-﻿import os, sys
+import os, sys
 import pandas as pd
 import streamlit as st
 
@@ -35,8 +35,6 @@ cache, cached_answer, log_request = loaded
 if "history" not in st.session_state:
     st.session_state.history = []
 
-def set_q(text):
-    st.session_state.q = text
 
 with st.sidebar:
     st.write(f"Entries in cache: {len(cache.entries)}")
@@ -48,18 +46,6 @@ with st.sidebar:
     st.markdown("1. First question: a MISS, the model answers\n"
                 "2. Reworded version: a HIT, no model call\n"
                 "3. Same wording but a different planet or spacecraft: a MISS, with its own answer")
-
-st.markdown("**Examples**")
-cols = st.columns(5)
-examples = [
-    ("Saturn: original", "How many moons does Saturn have?"),
-    ("Saturn: reworded", "What is the number of moons Saturn has?"),
-    ("Jupiter: near-miss", "How many moons does Jupiter have?"),
-    ("Voyager 1", "When did Voyager 1 enter interstellar space?"),
-    ("Voyager 2: near-miss", "When did Voyager 2 enter interstellar space?"),
-]
-for col, (label, text) in zip(cols, examples):
-    col.button(label, on_click=set_q, args=(text,), use_container_width=True)
 
 query = st.text_input("Ask a question about the Solar System", key="q")
 used = len(st.session_state.history)
