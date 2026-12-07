@@ -9,6 +9,16 @@ A small RAG system over 11 Solar System text files, with a semantic cache that a
 
 A normal cache only matches identical text. This one compares the *meaning* of a new question with saved questions, using embeddings, and reuses the saved answer when they are close enough. It compares questions with questions, never answers with answers.
 
+## Credits & Acknowledgements
+
+**AI assistance:** This project was developed with assistance from Claude (Anthropic). The code, corpus summaries and test questions were created collaboratively with AI assistance. I was responsible for the system design decisions, implementation direction, running experiments, testing and validating the results.
+
+**Project reference:** The project follows a brief on semantic caching and cost-aware model routing from [source].
+
+**Dataset:** The Solar System corpus consists of original summaries prepared for this project, with the exception of `solar_system.txt`, which is sourced from [source].
+
+**Technology stack:** Python, Llama 3.2 (Ollama), Sentence Transformers (`all-MiniLM-L6-v2`), LiteLLM, Streamlit, pandas, NumPy and SQLite.
+
 ## Results
 
 60 requests: 30 questions, then 30 rewordings of them. Same model, prompt, retrieval and scorer in both runs.
